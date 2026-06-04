@@ -27,7 +27,7 @@ chicago-taxi-qa/
 │       └── 500.txt                      # Filtered logs for 500 errors
 │
 └── queries/
-    └── db_diagram.png                   # Table relationship diagram
+    └── db_diagram.svg                   # Table relationship diagram
 ```
 
 ---
@@ -58,7 +58,8 @@ weather_records (PK: record_id)
       trips.start_ts = weather_records.ts
 ```
  
----
+### ER diagram for a visual overview of the schema: 
+![queries/db_diagram.svg](queries/db_diagram.svg)
 
 ## Module 1 — Console log analysis
  
